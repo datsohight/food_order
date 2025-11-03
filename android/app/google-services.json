@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "393802424861",
+    "project_id": "bibo-f25ab",
+    "storage_bucket": "bibo-f25ab.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:393802424861:android:15c12219362aefb88fdcf4",
+        "android_client_info": {
+          "package_name": "com.example.food_order"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "393802424861-j42186k0dun6bf1qp5ihdomp7dr432c9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDRtQRolftRyuaGuO0oBXKSIUDFkHf4aHc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "393802424861-j42186k0dun6bf1qp5ihdomp7dr432c9.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
